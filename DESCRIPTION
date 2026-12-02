@@ -1,0 +1,29 @@
+Package: obrotomierz
+Type: Package
+Title: Open Data on Polish Savings Bonds and Retail Government Bonds
+Version: 0.1.0
+Authors@R: person("Rafał", "Błażewski", email = "rafal@blazewski.com",
+    role = c("aut", "cre"), comment = c(ORCID = "0009-0003-7680-1154"))
+Description: Reads the open datasets published by 'obrotomierz.pl' under
+    the CC BY 4.0 licence <https://obrotomierz.pl/en/data/api/>: every
+    Polish retail treasury savings bond issue since 1999 with its interest
+    rates and the realised return of every matured series, retail
+    government bonds in all 195 countries with the amounts held by
+    individuals in 16 of them, annual contribution limits for Polish
+    individual retirement accounts (IKE and IKZE) since 2004, interest
+    earned on cash by Polish local governments, and current account fees
+    and opening bonuses at banks in the 27 European Union countries. Each
+    dataset is also archived on 'Zenodo' with a DOI.
+License: MIT + file LICENSE
+URL: https://obrotomierz.pl/en/data/api/, https://obrotomierz.pl/dane/
+Depends: R (>= 3.5.0)
+Imports: utils
+Encoding: UTF-8
+Language: en-GB
+NeedsCompilation: no
+Packaged: 2026-11-11 15:39:11 UTC; Lenovo
+Author: Rafał Błażewski [aut, cre] (ORCID:
+    <https://orcid.org/0009-0003-7680-1154>)
+Maintainer: Rafał Błażewski <rafal@blazewski.com>
+Repository: CRAN
+Date/Publication: 2026-12-02 12:50:15 UTC

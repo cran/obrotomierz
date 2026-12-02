@@ -1,0 +1,12 @@
+bibentry(
+  bibtype = "Misc",
+  title = "Open data on Polish savings bonds, retail government bonds and safe savings",
+  author = person("Rafał", "Błażewski"),
+  organization = "obrotomierz.pl",
+  year = "2026",
+  url = "https://obrotomierz.pl/dane/",
+  note = "CC BY 4.0. Each dataset is archived on Zenodo with its own DOI; obr_datasets() lists them.",
+  textVersion = paste(
+    "Błażewski, R. (2026). Open data on Polish savings bonds, retail government bonds and safe savings.",
+    "obrotomierz.pl. https://obrotomierz.pl/dane/ (CC BY 4.0; each dataset has its own DOI on Zenodo, see obr_datasets()).")
+)
